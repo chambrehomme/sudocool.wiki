@@ -23,10 +23,12 @@ We chose **Ktor** as the backend framework.
 ### Alternatives Considered
 #### Spring Boot
 Spring Boot was considered because it is a mature and widely adopted JVM backend framework with a large ecosystem and extensive production features.
+
 -> **Decision**: Rejected due to unnecessary complexity and framework overhead
 
 #### Javalin
 Javalin was another lightweight JVM alternative. It provides a simple API for building HTTP services and is well suited for small REST services.
+
 -> **Decision**: Rejected because its simplicity does not provide a significant advantage for our project, while Ktor offers deeper integration with Kotlin features such as coroutines and Kotlin Serialization
 
 
